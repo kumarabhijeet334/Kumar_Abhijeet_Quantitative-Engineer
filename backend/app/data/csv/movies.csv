@@ -1,0 +1,21 @@
+movie_id,title,genre,release_year,budget_usd,runtime_min,director,rating_mpaa
+1,Stellar Run,Sci-Fi,2025,19000000,88,A.Sharma,A
+2,Dark Orbit,Sci-Fi,2024,40000000,116,B.Patel,U
+3,Last Kingdom,Drama,2024,22000000,98,C.Singh,A
+4,Neon Pulse,Action,2025,74000000,96,D.Rao,A
+5,The Hollow,Horror,2025,59000000,89,E.Kumar,U
+6,Comedy Gold,Comedy,2024,16000000,112,A.Sharma,U
+7,Laugh Track,Comedy,2025,69000000,88,B.Patel,A
+8,Desert Storm,Action,2024,30000000,138,C.Singh,U
+9,Quiet Hours,Drama,2025,62000000,120,D.Rao,U
+10,Ocean Deep,Drama,2024,25000000,139,E.Kumar,UA
+11,Pixel Wars,Sci-Fi,2025,40000000,104,A.Sharma,U
+12,Night Bloom,Romance,2025,48000000,98,B.Patel,U
+13,Iron Gate,Action,2025,53000000,97,C.Singh,UA
+14,The Mist,Horror,2024,49000000,118,D.Rao,U
+15,Sunrise Comedy,Comedy,2024,63000000,100,E.Kumar,UA
+16,Velocity,Action,2025,15000000,122,A.Sharma,A
+17,Echo Chamber,Drama,2025,51000000,109,B.Patel,A
+18,Phantom Light,Sci-Fi,2024,13000000,90,C.Singh,A
+19,Tender Hearts,Romance,2025,34000000,122,D.Rao,U
+20,Frozen Peak,Drama,2024,34000000,97,E.Kumar,UA
